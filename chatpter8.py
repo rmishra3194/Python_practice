@@ -103,7 +103,7 @@ def any_lowercase5(s):
         
     return True
 
-print(any_lowercase5('MAMA'))
+#print(any_lowercase5('MAMA'))
 
 
 def rotate_word(word: str, shift: int) -> str:
@@ -123,3 +123,6 @@ def rotate_word(word: str, shift: int) -> str:
       result.append(char)
 
   return "".join(result)
+
+
+print(rotate_word('Emma', 8))
